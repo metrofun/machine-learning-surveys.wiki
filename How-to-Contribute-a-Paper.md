@@ -12,7 +12,7 @@ First of all, thanks a lot for considering a contribution to this project! ğŸ‘ğ
 1. Open src/published.yaml
 2. Read comments about fields' meaning.
 3. Add your entry.
-4. [Install Node.JS](https://nodejs.org/en/download/package-manager/)
+4. [Install latest Node.JS](https://nodejs.org/en/download/package-manager/)
 5. Install dependencies by running command inside a project folder: 
 ```
 npm install
