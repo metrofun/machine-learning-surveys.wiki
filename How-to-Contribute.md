@@ -1,0 +1,18 @@
+## 1. Check Submission Checklist
+* The proposal is timely and appropriate for its field.
+* The proposal is credible. E.g.:
+* * What are the author's credentials?
+* * Where was the source published?
+* * What is an online citation count?
+* Do not propose your own papers (ask somebody to do that for you 😅).
+
+## 2. Make a Change
+1. Open src/published.yaml
+2. Read comments about fields' meaning.
+3. Add your entry.
+4. [Install Node.JS](https://nodejs.org/en/download/package-manager/)
+5. Regenerate README.md by running:
+`node ./src/publish.js`
+
+## 3. Send a Pull Request 🎉🎉🎉
+* Include credibility evidence in the message.
