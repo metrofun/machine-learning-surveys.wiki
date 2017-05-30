@@ -1,4 +1,4 @@
-First of all, thanks a lot for considering a contribution to this project! 👏👏👏 
+First of all, thanks a lot for considering contributing to this project! 👏👏👏 
 
 ## 1. Check Submission Checklist 👮
 * The proposal is timely and appropriate for its field.
