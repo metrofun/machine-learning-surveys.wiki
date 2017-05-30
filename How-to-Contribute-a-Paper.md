@@ -13,8 +13,14 @@ First of all, thanks a lot for considering a contribution to this project! 👏�
 2. Read comments about fields' meaning.
 3. Add your entry.
 4. [Install Node.JS](https://nodejs.org/en/download/package-manager/)
-5. Regenerate README.md by running:
-`node ./src/publish.js`
+5. Install dependencies by running command inside a project folder: 
+```
+npm install
+```
+6. Regenerate README.md by running:
+```shell
+node ./src/publish.js
+```
 
 ## 3. Send a Pull Request 🎉🎉🎉
 * Include credibility evidence in the message.
