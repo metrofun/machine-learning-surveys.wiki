@@ -11,7 +11,7 @@ First of all, thanks a lot for considering contributing to this project! 👏�
 * Sometimes break rules.
 
 ## 2. Create an Issue 👩‍💻
-* Include credibility evidence in the message.
+* Provide some credibility evidence in it.
 
 # OR
 
@@ -30,4 +30,4 @@ node ./src/publish.js
 ```
 
 ## 4. Send a Pull Request 🎉🎉🎉
-* Include credibility evidence in the message.
+* Mention some credibility evidence in it.
