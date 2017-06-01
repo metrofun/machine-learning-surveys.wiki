@@ -6,7 +6,9 @@ First of all, thanks a lot for considering contributing to this project! 👏�
 * * What are the author's credentials?
 * * Where was the source published?
 * * What is an online citation count?
+* * Do you personally like it?
 * Do not propose your own papers (ask somebody to do that for you 😅).
+* Sometimes break rules.
 
 ## 2. Create an Issue 👩‍💻
 * Include credibility evidence in the message.
