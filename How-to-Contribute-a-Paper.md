@@ -13,7 +13,7 @@ First of all, thanks a lot for considering contributing to this project! 👏�
 
 # OR
 
-## 2. Make a Change 😎🤘
+## 2. Make a Code Change 😎🤘
 1. Open src/published.yaml
 2. Read comments about fields' meaning.
 3. Add your entry.
